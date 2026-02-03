@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>公告图片预览</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      background: #fff;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    .image-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+
+    .image-container img {
+      max-width: 100%;
+      max-height: 90vh;
+      height: auto;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      border-radius: 4px;
+    }
+
+    /* 修改：底部居中定位 */
+    #download-link {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 1000;
+      text-align: center; /* 确保文字在容器内居中 */
+    }
+
+    #download-link a {
+      color: #1E90FF;
+      font-size: 16px;
+      text-decoration: underline;
+      font-family: "Microsoft YaHei", sans-serif;
+      cursor: pointer;
+      padding: 8px 16px; /* 增加点击区域，提升体验 */
+      display: inline-block; /* 使 padding 生效 */
+    }
+
+    #download-link a:hover {
+      color: #0066CC;
+      text-decoration: none; /* 悬停时去掉下划线更清爽 */
+    }
+
+    @media (max-width: 600px) {
+      #download-link a {
+        font-size: 14px;
+        padding: 6px 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="image-container">
+    <img src="债权转让通知暨债务催收公告.png" alt="债权转让公告" />
+  </div>
+
+  <div id="download-link">
+    <a href="debt_transfer_notice.pdf" download="登报资产数据-交割版20260122.xlsx">
+      登报资产数据-交割版20260122
+    </a>
+  </div>
+</body>
+</html>
